@@ -1,0 +1,25 @@
+{
+  /* This metadata file manages the Active Learning cycles.
+     - iteration_0: The initial labeled pool (e.g., first 100 samples) and the remaining unlabeled pool.
+     - Subsqeuent iterations (1, 2, ...) will be automatically appended by the script.
+     - 'test': Fixed test set IDs for consistent evaluation (RMSE, R2).
+  */
+  "iteration_0": {
+    "split": {
+      "test": [
+        /* Put 10-20 sample Test IDs here for demonstration */
+        1001, 1002, 1003
+      ],
+      "labeled": [
+        /* Put the initial 100 IDs here */
+        1, 2, 3, 4, 5
+      ],
+      "unlabeled": [
+        /* Put the rest of the available compound IDs here */
+        101, 102, 103, 104, 105
+      ]
+    },
+    "excluded_scaffold_groups": [],
+    "test_scaffold_groups": []
+  }
+}
